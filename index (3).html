@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Układ jak na schemacie</title>
+    <style>
+       
+        body {
+           
+        }
+        
+
+        aside {
+            background-color: rgb(132, 0, 255);
+            width: 100%;
+            border: 2px solid black;
+           
+            height: 50px; 
+        }
+        
+        header { 
+            background-color: rgb(255, 0, 0);
+            width: 100%; 
+            border: 2px solid black;
+            height: 50px;
+        }
+
+        nav { 
+            background-color: aquamarine;
+            width: 100%;
+            border: 2px solid black;
+            height: 50px;
+        }
+
+  
+        main {
+            background-color: transparent;
+            width: 100%;
+            border: 2px solid black;
+            display: flex; 
+            padding: 10px 0;
+            box-sizing: border-box; 
+        }
+
+       
+        .sekcja {
+            background-color: #ffffff; 
+            border: 2px solid black;
+            width: 30%; 
+            margin: 0 auto; 
+            text-align: center;
+            height: 150px;
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+        }
+        
+        footer { 
+            background-color: greenyellow; 
+            border: 2px solid black;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>Blok nagłówkowy</header>
+    <nav>Blok artykułu</nav>
+    
+    <main>Blok główny
+        <div class="sekcja">Sekcja pierwsza</div>
+        <div class="sekcja">Sekcja druga</div>
+        <div class="sekcja">Sekcja trzecia</div>
+    </main>
+
+    <footer>Blok stopki</footer>
+
+</body>
+</html>
